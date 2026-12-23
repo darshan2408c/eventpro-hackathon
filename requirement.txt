@@ -1,2 +1,1 @@
-# EventPro - Problem Statement 6
 # Uses Python standard libraries only.
