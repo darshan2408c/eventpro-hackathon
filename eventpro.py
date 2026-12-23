@@ -1,5 +1,4 @@
 # EventPro - Event Registration & Management System
-# Problem Statement 6, UE26CS151A
 
 import csv
 import json
