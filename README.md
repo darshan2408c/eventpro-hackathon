@@ -1,9 +1,5 @@
 # EventPro – Event Registration & Management System
 
-**Course Code:** UE26CS151A  
-**Problem Statement:** 6  
-**Project Type:** Python-based Console Application
-
 ## 1. Project Overview
 
 EventPro is an Event Registration and Management System developed using Python. It allows users to manage events, maintain participant records, register participants for events, track registrations and generate analytical reports.
